@@ -13,15 +13,5 @@ A simple e-commerce store frontend built with HTML, CSS and Javascript
 -Clone the repository
 Open 'index.html' in your browser(Go live)
 
-# Screenshots
 
-<img src="docs/screenshots/image1.png" width="800" />
-<img src="docs/screenshots/image2.png" width="800" />
-<img src="docs/screenshots/image3.png" width="800" />
-<img src="docs/screenshots/image4.png" width="800" />
-<img src="docs/screenshots/image5.png" width="800" />
-<img src="docs/screenshots/image6.png" width="800" />
-<img src="docs/screenshots/image7.png" width="800" />
-<img src="docs/screenshots/image8.png" width="800" />
-<img src="docs/screenshots/image9.png" width="800" />
 
